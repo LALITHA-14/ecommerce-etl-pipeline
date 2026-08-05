@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Airflow
+logs/
+airflow.db
+airflow-webserver.pid
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+
+# Python cache
+*.egg-info/
+
+# MySQL
+mysql_data/
+
+# Docker
+*.log
+
+# Misc
+*.tmp
